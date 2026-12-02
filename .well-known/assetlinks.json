@@ -1,1 +1,9 @@
 
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kazirodoshi11_eng.twa",
+        "sha256_cert_fingerprints": ["36:6D:8A:72:8B:22:E4:22:22:11:AD:2D:42:13:C7:CC:0E:43:F1:7E:B0:20:CD:1F:0D:C2:48:BC:59:27:58:68"]
+      }
+    }]
